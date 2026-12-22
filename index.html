@@ -1,7 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Google Analytics (G-9KG43KSFSF) loads from the cookie notice script at the end of the page, and only after a visitor accepts -->
+<!-- Google Analytics (G-9KG43KSFSF) loads on page load -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9KG43KSFSF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9KG43KSFSF');</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
@@ -406,22 +408,7 @@ form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .modebtn:hover{border-color:var(--ink)}
 @media (max-width:1380px){ .head-phone{display:none} }
 @media (max-width:1180px){ .modebtn{margin-left:auto;order:2} .menu-btn{margin-left:0;order:3} }
-/* cookie notice: a small cut plate, same clipped corner as the buttons */
-.consent{position:fixed;z-index:45;right:20px;bottom:20px;width:min(410px,calc(100vw - 24px));filter:drop-shadow(0 14px 26px rgba(0,0,0,.42));animation:consentin .45s .3s cubic-bezier(.2,.7,.2,1) backwards}
-.consent:focus{outline:0}
-.consent-in{position:relative;isolation:isolate;padding:20px 20px 22px;background:var(--rule);clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%)}
-.consent-in::before{content:"";position:absolute;inset:1px;z-index:-1;background:var(--card);border-top:3px solid var(--btn);clip-path:polygon(0 0,100% 0,100% calc(100% - 15.6px),calc(100% - 15.6px) 100%,0 100%)}
-.consent p{font-size:1rem;line-height:1.45;margin-bottom:14px}
-.consent a{color:var(--red);font-weight:600;white-space:nowrap}
-.consent-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.consent .btn{min-height:44px}
-.consent .btn.ghost{clip-path:none}
-@keyframes consentin{from{opacity:0;transform:translateY(16px)}}
-.foot-base button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-.foot-base button:hover{color:var(--plate-ink);text-decoration:underline}
 .policy h3{margin-top:14px}
-@media (max-width:760px){ .consent{right:12px;bottom:calc(82px + env(safe-area-inset-bottom,0px))} .consent-in{padding:17px 16px 18px} }
-@media (prefers-reduced-motion:reduce){ .consent{animation:none} }
 </style>
 <script>/* Old service links like /#welding now open the service page */(function(){var s=['waterjet-cutting','welding','machining','custom-fabrication','metal-signs'],h=(location.hash||'').slice(1);if(s.indexOf(h)>=0)location.replace('/'+h+'/')})();</script>
 <script>try{var m=localStorage.getItem('steidle-mode');if(m==='light'||m==='dark')document.documentElement.setAttribute('data-mode',m)}catch(e){}</script>
@@ -667,7 +654,7 @@ form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 <p class="formmsg" id="qmsg" role="alert" hidden></p>
 <div class="btnrow"><button class="btn" type="submit">Write up my request</button></div>
 <p class="muted">Have a DXF, a drawing or photos? You'll attach them to the email in the next step.</p>
-<p class="muted">We use your details to reply and quote the job. See our <a href="/#privacy">privacy policy</a>.</p>
+<p class="muted">We use your details to reply and quote the job. See our <a href="/privacy/">privacy policy</a>.</p>
 </form>
 <div class="result" id="qresult" hidden tabindex="-1">
 <h2>Your request is written up</h2>
@@ -704,13 +691,13 @@ form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 <h3>What we collect</h3>
 <p>When you email, call or stop by, we get what you give us: your name, company, phone, email, job details, and any drawings, files or photos. We use it to answer you, quote the job and do the work.</p>
 <h3>Cookies and analytics</h3>
-<p>We use Google Analytics only if you press Accept on the cookie notice. It then sets cookies named _ga that can last up to two years, and tells us which pages are visited, roughly where visitors are, what device they use, when our phone number is tapped and when a quote request is written up. It doesn't get what you wrote in the form.</p>
-<p>If you decline, Google Analytics never loads. Your browser stores your choice for 12 months, plus your light or dark setting if you change it. Change your choice any time with "Cookie choices" at the bottom of the site.</p>
+<p>This site uses Google Analytics to see how the site is used. It sets cookies named _ga that can last up to two years, and tells us which pages are visited, roughly where visitors are, what device they use, when our phone number is tapped and when a quote request is written up. It doesn't get what you wrote in the form.</p>
+<p>Your browser may store your light or dark setting if you change it. This site is for customers in the United States.</p>
 <h3>Other companies involved</h3>
 <p>The lettering on this site loads from Google Fonts, so Google receives your IP address on every visit. The site is hosted on GitHub Pages, which logs visitors' IP addresses for security. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub</a> privacy policies.</p>
 <p>We don't sell your information.</p>
 <h3>Our legal grounds</h3>
-<p>Under GDPR, these are: steps you asked for before or during a job (quotes and work), your consent (analytics cookies), and our legitimate interest in a secure, working website (hosting and fonts).</p>
+<p>Under GDPR, these are: steps you asked for before or during a job (quotes and work), our legitimate interest in seeing how the site is used (analytics), and our legitimate interest in a secure, working website (hosting and fonts).</p>
 <h3>How long we keep it</h3>
 <p>Only as long as we need it for the job, repeat orders, and our tax and legal records.</p>
 <h3>Your choices</h3>
@@ -725,7 +712,7 @@ form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 <div><h3>Shop</h3><ul><li>113 Pike Street</li><li>Bromley, KY 41016</li><li>Monday to Friday</li><li>7 AM to 3 PM</li><li><a href="https://www.google.com/maps/dir/?api=1&destination=113+Pike+St%2C+Bromley%2C+KY+41016" target="_blank" rel="noopener">Directions</a></li></ul></div>
 <div><h3>Contact</h3><ul><li><a href="tel:+18595810122">859-581-0122</a></li><li>Fax 859-581-1105</li><li>sales@steidlefab.com</li><li><a href="/#quote">Request a quote</a></li><li><a href="/#about">About the shop</a></li></ul></div>
 </div>
-<div class="foot-base"><span>&copy; 2026 Steidle Fabricating Co. &middot; Bromley, KY</span><span><a href="/#privacy">Privacy policy</a> &middot; <button type="button" id="cookieAgain">Cookie choices</button></span><span>Serving Northern Kentucky and Greater Cincinnati</span></div>
+<div class="foot-base"><span>&copy; 2026 Steidle Fabricating Co. &middot; Bromley, KY</span><span><a href="/privacy/">Privacy policy</a></span><span>Serving Northern Kentucky and Greater Cincinnati</span></div>
 </div></footer>
 <div class="actionbar"><a class="btn ghost" href="tel:+18595810122">Call the shop</a><a class="btn" href="/#quote">Get a quote</a></div>
 <script>
@@ -908,50 +895,6 @@ form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
       else go();
     }
   })();
-})();
-</script>
-
-<section class="consent" id="consent" aria-label="Cookie choices" tabindex="-1" hidden><div class="consent-in">
-<p>We'd like to use Google Analytics cookies to see how people find the shop. They stay off unless you accept. <a href="/#privacy">Privacy policy</a></p>
-<div class="consent-btns"><button class="btn sm" type="button" data-choice="accepted">Accept</button><button class="btn sm ghost" type="button" data-choice="declined">Decline</button></div>
-</div></section>
-<script>
-/* Cookie notice. Google Analytics does not load, and sets no cookies, until a visitor presses Accept.
-   The choice is kept in this browser for 12 months; "Cookie choices" in the footer reopens the notice. */
-(function(){
-  var GA_ID='G-9KG43KSFSF', KEY='steidle-cookie-choice', YEAR=365*24*60*60*1000;
-  var box=document.getElementById('consent'), again=document.getElementById('cookieAgain'), reopened=false;
-  function read(){
-    try{ var c=JSON.parse(localStorage.getItem(KEY)); return c&&Date.now()-c.at<YEAR?c.choice:null }catch(e){ return null }
-  }
-  function save(choice){ try{ localStorage.setItem(KEY,JSON.stringify({choice:choice,at:Date.now()})) }catch(e){} }
-  function startAnalytics(){
-    window['ga-disable-'+GA_ID]=false;
-    if(window.gtag) return;
-    window.dataLayer=window.dataLayer||[];
-    window.gtag=function(){ window.dataLayer.push(arguments) };
-    window.gtag('js',new Date()); window.gtag('config',GA_ID);
-    var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(s);
-  }
-  function stopAnalytics(){
-    window['ga-disable-'+GA_ID]=true;
-    var host=location.hostname.replace(/^www\./,'');
-    document.cookie.split(';').forEach(function(c){
-      var name=c.split('=')[0].trim(); if(name.indexOf('_ga')!==0) return;
-      ['','; domain='+host,'; domain=.'+host].forEach(function(d){ document.cookie=name+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/'+d });
-    });
-  }
-  var choice=read();
-  if(choice==='accepted') startAnalytics();
-  box.hidden=!!choice;
-  box.addEventListener('click',function(e){
-    var b=e.target.closest('[data-choice]'); if(!b) return;
-    save(b.dataset.choice);
-    if(b.dataset.choice==='accepted') startAnalytics(); else stopAnalytics();
-    box.hidden=true;
-    if(reopened){ again.focus(); reopened=false; }
-  });
-  again.addEventListener('click',function(){ reopened=true; box.hidden=false; box.focus(); });
 })();
 </script>
 
