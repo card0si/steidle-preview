@@ -697,6 +697,8 @@ form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest?e.target.closest('a[href^="tel:"]'):null;
     if(a&&typeof gtag==='function') gtag('event','phone_call_click',{link_url:a.href});
+    var d=e.target&&e.target.closest?e.target.closest('a[href*="google.com/maps/dir"]'):null;
+    if(d&&typeof gtag==='function') gtag('event','directions_click',{link_url:d.href});
   },true);
   var f=document.getElementById('qform'), res=document.getElementById('qresult');
   if(f) f.addEventListener('submit',function(){
