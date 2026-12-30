@@ -398,6 +398,14 @@ form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media (max-width:1180px){ .modebtn{margin-left:auto;order:2} .menu-btn{margin-left:0;order:3} }
 </style>
 <script>try{var m=localStorage.getItem('steidle-mode');if(m==='light'||m==='dark')document.documentElement.setAttribute('data-mode',m)}catch(e){}</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "101cj0kf9tp");
+</script>
 </head>
 <body>
 
@@ -930,6 +938,8 @@ form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest?e.target.closest('a[href^="tel:"]'):null;
     if(a&&typeof gtag==='function') gtag('event','phone_call_click',{link_url:a.href});
+    var d=e.target&&e.target.closest?e.target.closest('a[href*="google.com/maps/dir"]'):null;
+    if(d&&typeof gtag==='function') gtag('event','directions_click',{link_url:d.href});
   },true);
   var f=document.getElementById('qform'), res=document.getElementById('qresult');
   if(f) f.addEventListener('submit',function(){
